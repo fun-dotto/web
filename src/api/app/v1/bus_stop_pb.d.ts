@@ -2,7 +2,7 @@
 // @generated from file app/v1/bus_stop.proto (package app.v1, syntax proto3)
 /* eslint-disable */
 
-import type { GenFile, GenMessage } from "@bufbuild/protobuf/codegenv2";
+import type { GenFile, GenMessage, GenService } from "@bufbuild/protobuf/codegenv2";
 import type { Message } from "@bufbuild/protobuf";
 
 /**
@@ -36,4 +36,56 @@ export declare type BusStop = Message<"app.v1.BusStop"> & {
  * Use `create(BusStopSchema)` to create a new message.
  */
 export declare const BusStopSchema: GenMessage<BusStop>;
+
+/**
+ * ListBusStops の Request。
+ *
+ * @generated from message app.v1.ListBusStopsRequest
+ */
+export declare type ListBusStopsRequest = Message<"app.v1.ListBusStopsRequest"> & {
+};
+
+/**
+ * Describes the message app.v1.ListBusStopsRequest.
+ * Use `create(ListBusStopsRequestSchema)` to create a new message.
+ */
+export declare const ListBusStopsRequestSchema: GenMessage<ListBusStopsRequest>;
+
+/**
+ * ListBusStops の Response。
+ *
+ * @generated from message app.v1.ListBusStopsResponse
+ */
+export declare type ListBusStopsResponse = Message<"app.v1.ListBusStopsResponse"> & {
+  /**
+   * バス停の一覧。
+   *
+   * @generated from field: repeated app.v1.BusStop bus_stops = 1;
+   */
+  busStops: BusStop[];
+};
+
+/**
+ * Describes the message app.v1.ListBusStopsResponse.
+ * Use `create(ListBusStopsResponseSchema)` to create a new message.
+ */
+export declare const ListBusStopsResponseSchema: GenMessage<ListBusStopsResponse>;
+
+/**
+ * バス停を提供する。
+ *
+ * @generated from service app.v1.BusStopService
+ */
+export declare const BusStopService: GenService<{
+  /**
+   * バス停の一覧を取得する。
+   *
+   * @generated from rpc app.v1.BusStopService.ListBusStops
+   */
+  listBusStops: {
+    methodKind: "unary";
+    input: typeof ListBusStopsRequestSchema;
+    output: typeof ListBusStopsResponseSchema;
+  },
+}>;
 

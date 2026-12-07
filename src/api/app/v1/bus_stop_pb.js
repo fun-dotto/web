@@ -2,14 +2,14 @@
 // @generated from file app/v1/bus_stop.proto (package app.v1, syntax proto3)
 /* eslint-disable */
 
-import { fileDesc, messageDesc } from "@bufbuild/protobuf/codegenv2";
+import { fileDesc, messageDesc, serviceDesc } from "@bufbuild/protobuf/codegenv2";
 import { file_google_api_field_behavior } from "../../google/api/field_behavior_pb";
 
 /**
  * Describes the file app/v1/bus_stop.proto.
  */
 export const file_app_v1_bus_stop = /*@__PURE__*/
-  fileDesc("ChVhcHAvdjEvYnVzX3N0b3AucHJvdG8SBmFwcC52MSItCgdCdXNTdG9wEg8KAmlkGAEgASgJQgPgQQMSEQoEbmFtZRgCIAEoCUID4EEDYgZwcm90bzM", [file_google_api_field_behavior]);
+  fileDesc("ChVhcHAvdjEvYnVzX3N0b3AucHJvdG8SBmFwcC52MSItCgdCdXNTdG9wEg8KAmlkGAEgASgJQgPgQQMSEQoEbmFtZRgCIAEoCUID4EEDIhUKE0xpc3RCdXNTdG9wc1JlcXVlc3QiOgoUTGlzdEJ1c1N0b3BzUmVzcG9uc2USIgoJYnVzX3N0b3BzGAEgAygLMg8uYXBwLnYxLkJ1c1N0b3AyWwoOQnVzU3RvcFNlcnZpY2USSQoMTGlzdEJ1c1N0b3BzEhsuYXBwLnYxLkxpc3RCdXNTdG9wc1JlcXVlc3QaHC5hcHAudjEuTGlzdEJ1c1N0b3BzUmVzcG9uc2ViBnByb3RvMw", [file_google_api_field_behavior]);
 
 /**
  * Describes the message app.v1.BusStop.
@@ -17,4 +17,26 @@ export const file_app_v1_bus_stop = /*@__PURE__*/
  */
 export const BusStopSchema = /*@__PURE__*/
   messageDesc(file_app_v1_bus_stop, 0);
+
+/**
+ * Describes the message app.v1.ListBusStopsRequest.
+ * Use `create(ListBusStopsRequestSchema)` to create a new message.
+ */
+export const ListBusStopsRequestSchema = /*@__PURE__*/
+  messageDesc(file_app_v1_bus_stop, 1);
+
+/**
+ * Describes the message app.v1.ListBusStopsResponse.
+ * Use `create(ListBusStopsResponseSchema)` to create a new message.
+ */
+export const ListBusStopsResponseSchema = /*@__PURE__*/
+  messageDesc(file_app_v1_bus_stop, 2);
+
+/**
+ * バス停を提供する。
+ *
+ * @generated from service app.v1.BusStopService
+ */
+export const BusStopService = /*@__PURE__*/
+  serviceDesc(file_app_v1_bus_stop, 0);
 

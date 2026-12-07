@@ -88,6 +88,20 @@ export declare type ListBusTripsRequest = Message<"app.v1.ListBusTripsRequest"> 
    * @generated from field: google.type.Date date = 1;
    */
   date?: Date | undefined;
+
+  /**
+   * 起点となるバス停の ID。反対側の終点は常に大学になる。
+   *
+   * @generated from field: string stop_id = 2;
+   */
+  stopId: string;
+
+  /**
+   * 往路・復路。
+   *
+   * @generated from field: app.v1.BusTripDirection direction = 3;
+   */
+  direction: BusTripDirection;
 };
 
 /**
@@ -148,6 +162,39 @@ export enum BusTripAlert {
  * Describes the enum app.v1.BusTripAlert.
  */
 export declare const BusTripAlertSchema: GenEnum<BusTripAlert>;
+
+/**
+ * 往路・復路。
+ *
+ * @generated from enum app.v1.BusTripDirection
+ */
+export enum BusTripDirection {
+  /**
+   * 未指定。
+   *
+   * @generated from enum value: BUS_TRIP_DIRECTION_UNSPECIFIED = 0;
+   */
+  UNSPECIFIED = 0,
+
+  /**
+   * 往路（起点のバス停から大学へ）。
+   *
+   * @generated from enum value: BUS_TRIP_DIRECTION_TO_UNIVERSITY = 1;
+   */
+  TO_UNIVERSITY = 1,
+
+  /**
+   * 復路（大学から起点のバス停へ）。
+   *
+   * @generated from enum value: BUS_TRIP_DIRECTION_FROM_UNIVERSITY = 2;
+   */
+  FROM_UNIVERSITY = 2,
+}
+
+/**
+ * Describes the enum app.v1.BusTripDirection.
+ */
+export declare const BusTripDirectionSchema: GenEnum<BusTripDirection>;
 
 /**
  * バスの運行情報を提供する。
