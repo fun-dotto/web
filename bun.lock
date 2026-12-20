@@ -8,7 +8,7 @@
         "@base-ui/react": "1.9.0",
         "@bufbuild/protobuf": "2.17.0",
         "@connectrpc/connect": "2.3.0",
-        "@connectrpc/connect-node": "2.3.0",
+        "@connectrpc/connect-node": "2.4.1",
         "@next/third-parties": "16.4.6",
         "@notionhq/client": "5.31.1",
         "class-variance-authority": "0.7.1",
@@ -151,7 +151,7 @@
 
     "@connectrpc/connect": ["@connectrpc/connect@2.3.0", "https://npm.flatt.tech/@connectrpc/connect/-/connect-2.3.0.tgz", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0" } }, "sha512-rjAn8L9KbAZrkwiB8m1qzDsLs74hkYmwwM2iSWuxTPVOTRm/EZw31smKbQqPU50AXqJC5eKKpEnA6Uf/swQOgQ=="],
 
-    "@connectrpc/connect-node": ["@connectrpc/connect-node@2.3.0", "https://npm.flatt.tech/@connectrpc/connect-node/-/connect-node-2.3.0.tgz", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0", "@connectrpc/connect": "2.3.0" } }, "sha512-kcQgV4GqFIESsl0MOHInC9/wNYU4aJDvG1OfGR5Lq6/l0gqycSGqEk+fixXGcUtPLc8vJBgS4V1nTmWlh4o9gw=="],
+    "@connectrpc/connect-node": ["@connectrpc/connect-node@2.4.1", "", { "peerDependencies": { "@bufbuild/protobuf": "^2.7.0", "@connectrpc/connect": "2.4.1" } }, "sha512-5fq5fnDwO/MK5geNMqPm3pGw3Ayumz6mBqkucqAhSV9rxC2ZMvQOXLLl3jRAikGW3juZl3HV2ll1UXCaTRklWA=="],
 
     "@cspotcode/source-map-support": ["@cspotcode/source-map-support@0.8.1", "https://npm.flatt.tech/@cspotcode/source-map-support/-/source-map-support-0.8.1.tgz", { "dependencies": { "@jridgewell/trace-mapping": "0.3.9" } }, "sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw=="],
 
